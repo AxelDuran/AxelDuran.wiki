@@ -1,2 +1,7 @@
-Welcome to my wiki, where you can see what i have made/doing!<br><br>
-Bem vindo à minha página aonde você pode ver o que eu fiz/faço!
+Welcome, check out my work below!<br>
+Bem vindo, da uma olhada no meu trabalho abaixo!
+
+<br><br>
+
+* EN-US: https://github.com/AxelDuran/AxelDuran/wiki/About-me
+* PT-BR: https://github.com/AxelDuran/AxelDuran/wiki/Sobre-mim
