@@ -1,4 +1,3 @@
-<h1>Sobre mim</h1>
 Meu nome é Axel de Souza Duran e eu sou um cara apaixonado por desenvolvimento de jogos dês de pequeno já queria ser desenvolvedor de jogos e ver eles florescer no mercado.
 <br><br>
 Minha jornada ate agora:<br>
