@@ -7,9 +7,9 @@ Minha jornada ate agora:<br>
 2022 - Me formei na faculdade Veiga de Almeida em design de jogos.<br>
 2022 - Comecei a trabalhar na Code4All como instrutor de robótica,desenvolvimento de jogos e programação.<br>
 
-<h2>My projects</h2>
+<h2>Meus projetos</h2>
 
-I made a page so that people can view my projects at itch.io
-Check it out: https://amanosos.itch.io/
+Eu tenho uma página no itch.io aonde eu posto meus projetos
+Segue o link da página: https://amanosos.itch.io/
 
 
